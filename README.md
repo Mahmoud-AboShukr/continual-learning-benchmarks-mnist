@@ -54,7 +54,7 @@ This allows a direct comparison between simpler fully connected models and convo
 
 ```text
 continual-learning-split-mnist/
-├── TP2.ipynb
+├── continual-learning-benchmarks-mnist.ipynb
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -65,7 +65,7 @@ If you later expand the project, a more scalable structure would be:
 ```text
 continual-learning-split-mnist/
 ├── notebooks/
-│   └── TP2.ipynb
+│   └── continual-learning-benchmarks-mnist.ipynb
 ├── checkpoints/
 ├── logs/
 ├── plots/
